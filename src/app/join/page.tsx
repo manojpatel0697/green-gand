@@ -9,7 +9,7 @@ import join from "@/images/join-wide.jpg";
 export const metadata: Metadata = {
   title: "Become a Green Warrior",
   description:
-    "Join The Green Gang. Students, teachers, parents and school staff all have a part to play.",
+    "Join the Green Gang. Students, teachers, parents and school staff all have a part to play.",
   alternates: { canonical: "/join" },
 };
 
@@ -58,7 +58,7 @@ export default function Join() {
         </div>
       </section>
 
-      <section className="section section--dark">
+      <section className="section section--fresh">
         <div className="wrap split split--steps">
           <div>
             <h2 className="statement">The Green Warrior’s promise</h2>

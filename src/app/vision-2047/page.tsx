@@ -7,7 +7,6 @@ import { horizons, plan, treeCare } from "@/lib/content";
 import { pilotYear, trees } from "@/lib/more-content";
 import ambassador from "@/images/ambassador.jpg";
 import campus from "@/images/campus.jpg";
-import vision from "@/images/vision.jpg";
 import visionWide from "@/images/vision-wide.jpg";
 
 export const metadata: Metadata = {
@@ -20,7 +19,7 @@ export const metadata: Metadata = {
 export default function Vision() {
   return (
     <>
-      <section className="stage stage--photo-after stage--below">
+      <section className="stage">
         <div className="wrap stage__content">
           <div className="stage__copy">
             <h1 className="page-title one-line">Start small. Measure. Replicate.</h1>
@@ -28,13 +27,13 @@ export default function Vision() {
             <p className="big-number">50–100</p>
             <p>
               As a first step, CURLY GURLY proposes planting 50–100 established
-              nursery trees in Bengaluru school campuses, funded from AB’s
+              nursery trees on Bengaluru school campuses, funded from AB’s
               income as Vanaprastha Youth Ambassador. The first pilot is
-              proposed at VNS, subject to school approval.
+              proposed at Vidyaniketan School (VNS), subject to school approval.
             </p>
             <p className="motto">Plant with purpose. Nurture every tree.</p>
           </div>
-          <StagePhoto wide={visionWide} phone={vision} phoneFocus="50% 20%" alt="Students and a gardener planting a young tree on campus" />
+          <StagePhoto src={visionWide} alt="Students and a gardener planting a young tree on campus" />
           <ol className="plan" aria-label="Our plan">
             {plan.map((p) => (
               <li key={p.title}>
@@ -68,7 +67,7 @@ export default function Vision() {
         </div>
       </section>
 
-      <section className="section section--dark">
+      <section className="section section--fresh">
         <div className="wrap split">
           <div className="photo photo--portrait">
             <Image
@@ -89,7 +88,7 @@ export default function Vision() {
               It is one student’s first step towards three trees for every
               Indian, and an invitation for others to take theirs.
             </p>
-            <Link href="/join" className="text-link">Join The Green Gang</Link>
+            <Link href="/join" className="text-link">Join the Green Gang</Link>
           </div>
         </div>
       </section>
@@ -158,7 +157,7 @@ export default function Vision() {
         </div>
       </section>
 
-      <section className="section section--dark">
+      <section className="section section--fresh">
         <div className="wrap split split--steps">
           <div>
             <h2 className="statement">What the first year could look like</h2>

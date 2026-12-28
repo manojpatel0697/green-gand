@@ -49,7 +49,8 @@ export default function GreenSchool() {
               {campusIdeas.map((c) => <li key={c}>{c}</li>)}
             </ul>
             <p className="small">
-              Starting with the proposed VNS pilot, subject to school approval.
+              Starting with the proposed pilot at Vidyaniketan School (VNS),
+              subject to school approval.
             </p>
           </div>
         </div>
@@ -60,8 +61,8 @@ export default function GreenSchool() {
           <div className="intro">
             <h2>Nothing leaves without being useful</h2>
             <p className="lead">
-              In most schools, leftovers go into a bin and disappear. In a Green
-              School they would feed the next meal.
+              In many schools, leftovers go into a bin and disappear. In a Green
+              School, they would help to grow the next meal.
             </p>
           </div>
           <ol className="loop">
@@ -146,7 +147,7 @@ export default function GreenSchool() {
         </div>
       </section>
 
-      <section className="section section--dark">
+      <section className="section section--fresh">
         <div className="wrap">
           <div className="intro">
             <h2>Three ways to begin</h2>

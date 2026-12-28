@@ -10,7 +10,7 @@ import { TEAM_EMAIL } from "@/lib/site";
 export type RegistrationResult = { ok: boolean; message: string };
 
 const FAILED =
-  "We could not send your registration just now. Please try again, or use Copy responses and email it to " +
+  "We could not send your registration just now. Please try again, or use “Copy responses” and email them to " +
   `${TEAM_EMAIL}.`;
 
 const MINUTE = 60_000;
@@ -28,7 +28,7 @@ export async function register(form: FormData): Promise<RegistrationResult> {
   const id = line(form, "submissionId", 36);
   if (id && delivered.has(id)) return { ok: true, message: "" };
 
-  // Visitors can fake part of this header. The second limit covers everyone together.
+  // Caddy sets this to the visitor's real address. The second limit covers everyone together.
   const visitor = (await headers()).get("x-forwarded-for")?.slice(0, 200) ?? "unknown";
   if (!allow(`visitor:${visitor}`, 5, 10 * MINUTE) || !allow("everyone", 100, 60 * MINUTE)) {
     log("warn", "registration_rate_limited");

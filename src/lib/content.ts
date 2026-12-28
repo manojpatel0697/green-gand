@@ -236,6 +236,6 @@ export const faqs = [
   { q: "Do I need gardening experience?", a: "No. Curiosity is enough. You can begin with something as simple as weighing your food waste or looking after one plant." },
   { q: "My school is not part of the pilot. Can I still take part?", a: "Yes. You can start at home or with friends. Mention your school when you register, so we know where interest is growing." },
   { q: "Has the pilot at Vidyaniketan School been approved?", a: "Not yet. It is a proposal, and depends on approval by the school authorities and Mrs. Hansa Vithani’s agreement to mentor it." },
-  { q: "Are the pictures on this website real?", a: "Apart from the portrait of AB, our Youth Ambassador, they are illustrations made with AI. They show what a Green School could look like, not existing installations or real students." },
+  { q: "Are the pictures on this website real?", a: "Apart from the portrait of AB, our Youth Ambassador, which also appears in one film, they are illustrations made with AI. They show what a Green School could look like, not existing installations or real students." },
   { q: "What happens to my details?", a: "Your answers are emailed to the Green Gang team at ab@vanaprastha.life for registration and follow-up. This website does not store them. You can ask for them to be deleted at any time; our privacy page explains how." },
 ];

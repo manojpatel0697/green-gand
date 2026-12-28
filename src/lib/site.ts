@@ -1,5 +1,5 @@
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://thegreengang.life";
+  process.env.NEXT_PUBLIC_SITE_URL || "https://thegreengang.life";
 export const TEAM_EMAIL = "ab@vanaprastha.life";
 
 export const nav = [

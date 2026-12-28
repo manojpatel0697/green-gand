@@ -1,7 +1,6 @@
 /**
  * Slows down repeat submissions. Counts live in this server's memory, so they reset on
- * restart, and the host may run several copies at once, so the limits are approximate.
- * For firm limits, add a rate limit rule in the Vercel Firewall.
+ * restart. The server runs one copy of the site, so every submission is counted here.
  */
 const hits = new Map<string, number[]>();
 

@@ -7,7 +7,7 @@ import { StagePhoto } from "@/components/StagePhoto";
 import { roles } from "@/lib/content";
 import { pillars, revolutions } from "@/lib/more-content";
 import water from "@/images/water.jpg";
-import hero from "@/images/hero.jpg";
+import heroTall from "@/images/hero-tall.jpg";
 import heroWide from "@/images/hero-wide.jpg";
 import ambassador from "@/images/ambassador.jpg";
 import laboratory from "@/images/laboratory.jpg";
@@ -18,7 +18,7 @@ export default function Home() {
   return (
     <>
       <section className="stage stage--home">
-        <StagePhoto wide={heroWide} phone={hero} phoneFocus="42% 40%" alt="Four students in Green Gang shirts planting a mango sapling in a sunny school courtyard" />
+        <StagePhoto src={heroWide} tall={heroTall} alt="Four students in Green Gang shirts planting a mango sapling in a sunny school garden" />
         <div className="wrap stage__content">
           <div className="stage__copy">
             <p className="byline">An initiative by CURLY GURLY</p>
@@ -103,7 +103,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section section--dark">
+      <section className="section section--fresh">
         <div className="wrap">
           <div className="intro">
             <h2>Grow. Recover. Nurture.</h2>
@@ -130,7 +130,7 @@ export default function Home() {
             <h2>Why another Green Revolution?</h2>
             <p className="lead">The first one helped India feed itself. This one asks what kind of country we want to grow.</p>
           </div>
-          <table className="records">
+          <table className="records records--compare">
             <thead>
               <tr><th scope="col"><span className="sr-only">Topic</span></th><th scope="col">The first Green Revolution</th><th scope="col">The next one</th></tr>
             </thead>

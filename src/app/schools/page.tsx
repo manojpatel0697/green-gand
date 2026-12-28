@@ -85,7 +85,7 @@ export default function Schools() {
         </div>
       </section>
 
-      <section className="section section--dark">
+      <section className="section section--fresh">
         <div className="wrap split split--steps">
           <div>
             <h2>The toolkit for every chapter</h2>
@@ -95,7 +95,7 @@ export default function Schools() {
             </p>
             <p>If schools cannot come to the farm, let us take the farm to the school.</p>
           </div>
-          <ul className="ticks">
+          <ul className="ticks sheet">
             {toolkit.map((x) => <li key={x}>{x}</li>)}
           </ul>
         </div>
@@ -105,7 +105,7 @@ export default function Schools() {
         <div className="wrap">
           <div className="intro">
             <h2>An invitation to school leaders</h2>
-            <p className="lead">Here is what each side brings to the first conversation.</p>
+            <p className="lead">Here is what we ask, what we bring and what we would measure together.</p>
           </div>
           <ul className="ways ways--three">
             {invitation.map((x) => (

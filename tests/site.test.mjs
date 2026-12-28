@@ -4,13 +4,13 @@ import { spawn } from "node:child_process";
 import test, { after, before } from "node:test";
 
 const PORT = 3199;
-const BASE = `http://localhost:${PORT}`;
+const BASE = `http://127.0.0.1:${PORT}`;
 const PAGES = ["/", "/about", "/green-school", "/vision-2047", "/impact", "/join", "/schools", "/start-at-home", "/privacy", "/terms"];
 const html = {};
 let server;
 
 before(async () => {
-  server = spawn(process.execPath, ["node_modules/next/dist/bin/next", "start", "-p", String(PORT)], { stdio: "ignore" });
+  server = spawn(process.execPath, [".next/standalone/server.js"], { stdio: "ignore", env: { ...process.env, PORT: String(PORT), HOSTNAME: "127.0.0.1" } });
   for (let i = 0; ; i++) {
     try {
       await fetch(`${BASE}/api/health`);

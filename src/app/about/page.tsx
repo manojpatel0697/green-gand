@@ -5,9 +5,10 @@ import { Cta } from "@/components/Cta";
 import { StagePhoto } from "@/components/StagePhoto";
 import { beliefs, pilotSteps, principles } from "@/lib/content";
 import { objectives, people } from "@/lib/more-content";
-import about from "@/images/about.jpg";
 import aboutWide from "@/images/about-wide.jpg";
 import ambassador from "@/images/ambassador.jpg";
+import campus from "@/images/campus.jpg";
+import foodWaste from "@/images/food-waste.jpg";
 import impact from "@/images/impact.jpg";
 
 export const metadata: Metadata = {
@@ -21,7 +22,7 @@ export default function About() {
   return (
     <>
       <section className="stage">
-        <StagePhoto wide={aboutWide} phone={about} phoneFocus="50% 40%" alt="Students and their teacher walking along a green school path" />
+        <StagePhoto src={aboutWide} alt="Students and their teacher walking along a green school path" />
         <div className="wrap stage__content">
           <div className="stage__copy">
             <h1>The birth of The&nbsp;Green&nbsp;Gang</h1>
@@ -48,7 +49,7 @@ export default function About() {
             ))}
             <section id="pilot" className="card pilot" aria-labelledby="pilot-title">
               <p className="pilot__where">Where we begin</p>
-              <h2 id="pilot-title">Vidyaniketan School, Bengaluru</h2>
+              <h2 id="pilot-title">Vidyaniketan School (VNS), Bengaluru</h2>
               <p className="tag">Proposed · Subject to approval</p>
               <p>
                 The first pilot is proposed under the mentorship of Mrs. Hansa
@@ -85,7 +86,7 @@ export default function About() {
             </p>
             <p>
               Hasire Usiru is the belief. The Green Gang is the young people who
-              act on it. Curly Gurly started both, so that caring for the
+              act on it. CURLY GURLY started both, so that caring for the
               environment could move out of the textbook and into everyday life.
             </p>
             <p>
@@ -128,8 +129,8 @@ export default function About() {
       </section>
 
       <section className="section">
-        <div className="wrap">
-          <h2>What we believe</h2>
+        <div className="wrap beside">
+          <h2 className="statement">What we believe</h2>
           <ul className="principles">
             {principles.map((x) => (
               <li key={x.title}>
@@ -141,7 +142,7 @@ export default function About() {
         </div>
       </section>
 
-      <section className="section section--dark">
+      <section className="section section--fresh">
         <div className="wrap">
           <div className="intro">
             <h2>Seven things we set out to do</h2>
@@ -183,6 +184,9 @@ export default function About() {
               Seven steps, from weighing the first lunchbox leftovers to a food
               forest children can harvest for years.
             </p>
+            <div className="photo photo--wide">
+              <Image src={foodWaste} alt="Students weighing leftover food in the school canteen" fill sizes="(max-width: 800px) 92vw, 560px" />
+            </div>
           </div>
           <ol className="steps">
             {pilotSteps.map((s) => (
@@ -196,8 +200,8 @@ export default function About() {
       </section>
 
       <section className="section">
-        <div className="wrap">
-          <div className="intro intro--wide">
+        <div className="wrap split">
+          <div>
             <h2 className="statement">One Nation. One Community. One Green Revolution.</h2>
             <p className="lead">
               From one school to an entire city, and from one city to a nation,
@@ -209,6 +213,9 @@ export default function About() {
               When it becomes something we all do without being asked, we call
               it a revolution.
             </p>
+          </div>
+          <div className="photo photo--wide">
+            <Image src={campus} alt="Four students reading together under a mango tree" fill sizes="(max-width: 800px) 92vw, 640px" />
           </div>
         </div>
       </section>

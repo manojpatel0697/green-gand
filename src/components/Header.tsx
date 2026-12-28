@@ -7,7 +7,7 @@ import { useEffect, useState } from "react";
 import logo from "@/images/logo.png";
 import { nav } from "@/lib/site";
 
-const OVER_PHOTO = ["/", "/about", "/green-school", "/impact"];
+const PHOTO_PAGES = ["/", "/about", "/green-school", "/vision-2047", "/impact"];
 
 export function Header() {
   const pathname = usePathname();
@@ -15,11 +15,13 @@ export function Header() {
   const [scrolled, setScrolled] = useState(false);
   const close = () => setOpen(false);
 
-  // On these pages the menu sits on the photo until the visitor scrolls.
-  const overPhoto = OVER_PHOTO.includes(pathname) && !scrolled;
+  // On these pages the menu lies on the photo and scrolls away with it. Further down, it
+  // slides back in as a bar that stays.
+  const photo = PHOTO_PAGES.includes(pathname);
+  const state = !photo ? "bar" : scrolled ? "slide" : "photo";
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24);
+    const onScroll = () => setScrolled(window.scrollY > window.innerHeight * 0.7);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
@@ -33,7 +35,7 @@ export function Header() {
   }, [open]);
 
   return (
-    <header className="header" data-over-photo={overPhoto}>
+    <header className="header" data-state={state} data-open={open}>
       <div className="wrap header__row">
         <Link href="/" className="brand" onClick={close}>
           <Image src={logo} alt="" sizes="140px" loading="eager" />

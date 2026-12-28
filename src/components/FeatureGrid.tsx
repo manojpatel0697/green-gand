@@ -69,7 +69,7 @@ export function FeatureGrid() {
                 <dt>What comes first</dt>
                 <dd>{active.first}</dd>
               </dl>
-              <p className="small">Concept visualisation of the proposed programme.</p>
+              <p className="small">An illustration of the proposed programme.</p>
             </div>
             <div className="dialog__actions">
               <button type="button" className="button button--ghost" onClick={() => step(-1)}>Previous</button>

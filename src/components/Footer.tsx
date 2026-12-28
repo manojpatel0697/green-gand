@@ -16,14 +16,15 @@ export async function Footer() {
   return (
     <footer className="footer">
       <div className="wrap footer__grid">
-        <Image className="footer__logo" src={logo} alt="The Green Gang tree logo" sizes="150px" />
+        <Image className="footer__logo" src={logo} alt="The Green Gang tree logo" sizes="120px" />
         <div>
-          <p className="footer__motto">One school. One city. One nation.</p>
+          <p className="footer__motto"><span>One school.</span> <span>One city.</span> <span>One nation.</span></p>
           <p className="footer__note">
             Proposed programme, subject to school approval and technical
-            feasibility. Apart from the portrait of AB, photographs are illustrations made
-            with AI. They and the films show the proposed concept, not existing
-            installations, real students or school endorsement.
+            feasibility. Apart from the portrait of AB, which also appears in one film, the
+            pictures are illustrations made with AI. They and the films show the
+            proposed concept, not existing installations, other real students or
+            school endorsement.
           </p>
         </div>
         <nav className="footer__nav" aria-label="Footer">
@@ -45,7 +46,7 @@ export async function Footer() {
         </div>
       </div>
       <div className="wrap footer__legal">
-        <span>© {year} The Green Gang, an initiative by Curly Gurly</span>
+        <span>© {year} The Green Gang, an initiative by CURLY GURLY</span>
         <a href={`mailto:${TEAM_EMAIL}`}>{TEAM_EMAIL}</a>
         <Link href="/privacy">Privacy and cookies</Link>
         <Link href="/terms">Terms of use</Link>

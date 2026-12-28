@@ -37,7 +37,7 @@ export const objectives = [
 ];
 
 export const people = [
-  { title: "Curly Gurly", text: "The founder of the initiative. Hasire Usiru and The Green Gang both begin here." },
+  { title: "CURLY GURLY", text: "The founder of the initiative. Hasire Usiru and The Green Gang both begin here." },
   { title: "The Green Gang", text: "The youth-led movement itself: students first, supported by teachers, parents and school staff." },
   { title: "AB, Youth Ambassador", text: "Youth Ambassador of Vanaprastha Eco Village, who proposes to bring the first pilot together and to fund its first trees." },
   { title: "Mrs. Hansa Vithani", text: "Proposed mentor for the pilot at Vidyaniketan School, subject to her agreement and the school’s approval." },
@@ -85,7 +85,7 @@ export const pilotYear = [
 
 /* Impact */
 export const sums = [
-  { figure: "50 g", text: "left on one plate at lunch. About a spoonful or two." },
+  { figure: "50 g", text: "left on one plate at lunch. Just a few spoonfuls." },
   { figure: "1.5 kg", text: "a day, if 30 students in one class each leave that much." },
   { figure: "300 kg", text: "from that single class over a school year of 200 days." },
   { figure: "150 kg", text: "kept out of the bin if the class cuts its leftovers in half." },
@@ -158,7 +158,7 @@ export const easyPlants = [
 
 export const moreFaqs = [
   { q: "Does it cost anything to register?", a: "No. This website does not ask for any payment when you register." },
-  { q: "Can a whole class or school register together?", a: "Yes. Ask a teacher or parent to fill in the form as the adult contact, and explain your group in the last question." },
+  { q: "Can a whole class or school register together?", a: "Yes. A teacher or parent can register in their own name as the adult contact, and describe the group in the last question. Please do not list the children’s names." },
   { q: "I live outside Bengaluru. Is there a place for me?", a: "Yes. The first pilot is proposed in Bengaluru, and the aim is to reach the whole country by 2035. You can begin at home today." },
   { q: "I am a farmer or an expert. How can I help?", a: "We would love to learn from you. Register, and tell us what you know and how you would like to share it." },
 ];

@@ -5,7 +5,7 @@ import { TEAM_EMAIL } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Terms of use",
   description:
-    "The terms for using The Green Gang website: a proposed programme, illustrated images, general guidance and respectful use.",
+    "The terms for using The Green Gang website: a proposed programme, AI-made pictures, general guidance and respectful use.",
   alternates: { canonical: "/terms" },
 };
 
@@ -27,9 +27,10 @@ export default function Terms() {
 
         <h2>Images and films</h2>
         <p>
-          Apart from the portrait of AB, our Youth Ambassador, the photographs on
-          this website were created with artificial intelligence. They, and the
-          films, illustrate ideas. They do not show real students, schools or
+          The portrait of AB, our Youth Ambassador, is a real photograph. It also
+          appears in one of the films. The other pictures on this website were
+          created with artificial intelligence. They, and the films, illustrate
+          ideas. They do not show other real students, or real schools or
           installations.
         </p>
 
@@ -46,7 +47,7 @@ export default function Terms() {
           Registration is free. It tells us you are interested. It does not
           guarantee a place in any activity. Please give true details, and only
           register a child if you are their parent or guardian. Our{" "}
-          <Link href="/privacy">privacy page</Link> explains how we use them.
+          <Link href="/privacy">privacy page</Link> explains how we use your details.
         </p>
 
         <h2>Payments and refunds</h2>

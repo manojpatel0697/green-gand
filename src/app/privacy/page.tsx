@@ -25,15 +25,15 @@ export default function Privacy() {
 
         <h2>Who is responsible</h2>
         <p>
-          The Green Gang, an initiative by Curly Gurly, decides how your details
+          The Green Gang, an initiative by CURLY GURLY, decides how your details
           are used. Write to <Mail subject="Privacy question" />.
         </p>
 
         <h2>What we collect, and why</h2>
-        <p>We only receive details when you send the registration form.</p>
+        <p>We receive your details only when you send the registration form or email us.</p>
         <ul>
-          <li><strong>Name, city and school (optional):</strong> to know who is joining and from where.</li>
-          <li><strong>Age and date of birth (optional):</strong> to know when a parent or guardian must be involved.</li>
+          <li><strong>Name, city and, if you give it, school:</strong> to know who is joining and from where.</li>
+          <li><strong>Age and, if you give it, date of birth:</strong> to know when a parent or guardian must be involved.</li>
           <li><strong>Parent or guardian name:</strong> for applicants under 18.</li>
           <li><strong>An adult’s email address:</strong> to reply to you.</li>
           <li><strong>Your answers to three questions:</strong> to understand how you would like to take part.</li>
@@ -75,7 +75,7 @@ export default function Privacy() {
           from the address you registered with, and say what you would like.
         </p>
         <p>
-          Withdrawing is as simple as registering. It does not affect anything
+          Withdrawing your consent is as simple as registering. It does not affect anything
           we did before you asked.
         </p>
 

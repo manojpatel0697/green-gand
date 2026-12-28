@@ -6,7 +6,6 @@ import { metrics } from "@/lib/content";
 import { promises, sums } from "@/lib/more-content";
 import { Cta } from "@/components/Cta";
 import foodWaste from "@/images/food-waste.jpg";
-import impact from "@/images/impact.jpg";
 import impactWide from "@/images/impact-wide.jpg";
 
 export const metadata: Metadata = {
@@ -19,7 +18,7 @@ export const metadata: Metadata = {
 export default function Impact() {
   return (
     <>
-    <section className="stage stage--photo-after">
+    <section className="stage">
       <div className="wrap stage__content impact">
         <div className="stage__copy">
           <h1 className="page-title one-line">Measure what matters.</h1>
@@ -28,7 +27,7 @@ export default function Impact() {
             before any targets are set.
           </p>
         </div>
-        <StagePhoto wide={impactWide} phone={impact} phoneFocus="50% 15%" alt="Two students holding a basket of vegetables from the school garden" />
+        <StagePhoto src={impactWide} alt="Two students holding a basket of vegetables from the school garden" />
         <ul className="metrics" aria-label="What we will measure">
           {metrics.map((m) => (
             <li key={m.title} className="card">
@@ -110,7 +109,7 @@ export default function Impact() {
       </div>
     </section>
 
-      <section className="section section--dark">
+      <section className="section section--fresh">
         <div className="wrap">
           <div className="intro">
             <h2>Small numbers add up</h2>
