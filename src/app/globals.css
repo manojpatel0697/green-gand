@@ -332,6 +332,8 @@ blockquote { margin: 1.8rem 0 0; padding-left: 20px; border-left: 4px solid var(
 .pair h3, .ways h3 { font-size: 1.5rem; }
 .ticks--no li::before { top: 11px; height: 4px; border-radius: 4px; background: var(--leaf); }
 .ways { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; margin-bottom: 20px; }
+.ways--three { grid-template-columns: repeat(3, 1fr); }
+.photo--portrait { aspect-ratio: 4 / 5; max-width: 480px; }
 .ways > li { padding-top: 20px; border-top: 2px solid var(--gold); }
 .pledge li { padding: 18px 0; border-bottom: 1px solid rgb(230 185 101 / 0.4); font: 400 clamp(1.25rem, 2vw, 1.6rem)/1.4 var(--display); }
 .pledge li:first-child { padding-top: 0; }
@@ -407,7 +409,7 @@ blockquote { margin: 1.8rem 0 0; padding-left: 20px; border-left: 4px solid var(
 
 @media (min-width: 801px) and (max-width: 1300px) { .stage h1:not(.one-line) { font-size: 4.2vw; } }
 
-@media (max-width: 1100px) { .ways, .week, .trees { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 1100px) { .ways:not(.ways--three), .week, .trees { grid-template-columns: 1fr 1fr; } }
 
 @media (max-width: 800px) {
   .long { display: none; }

@@ -20,7 +20,7 @@ export default function Join() {
         <div className="join__photo">
           <Image
             src={join}
-            alt="Students, a teacher and parents holding potted saplings under a tree"
+            alt="Four students holding potted saplings, with parents and a farmer behind them"
             fill
             sizes="(max-width: 1100px) 1px, 100vw"
             style={{ objectPosition: "0% 40%" }}

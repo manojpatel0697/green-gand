@@ -93,7 +93,7 @@ export const features: Feature[] = [
   },
   {
     title: "Solar GrowBoxes", short: "Solar GrowBoxes", image: growboxes, focus: "50% 60%",
-    alt: "Students looking into a glass-fronted solar GrowBox full of greens",
+    alt: "Two students beside a glass-fronted solar GrowBox full of greens",
     text: "Use suitable compound-wall edges, courtyard corners and pathways without obstructing playgrounds or access.",
     learn: "How light, water and temperature change the way a plant grows.",
     first: "A site survey that keeps play areas, exits and emergency routes clear.",
@@ -121,7 +121,7 @@ export const features: Feature[] = [
   },
   {
     title: "Greener campuses", short: "Greener campuses", image: campus, focus: "50% 55%",
-    alt: "Children reading and playing in the shade of fruit trees",
+    alt: "Four students reading together under a mango tree",
     text: "Plant fruit-bearing and suitable timber trees, care for each tree and preserve space for children to play.",
     learn: "Naming trees, tracking their growth and noticing the birds and insects they bring.",
     first: "A planting map showing which species suits which spot, and who looks after it.",
@@ -236,6 +236,6 @@ export const faqs = [
   { q: "Do I need gardening experience?", a: "No. Curiosity is enough. You can begin with something as simple as weighing your food waste or looking after one plant." },
   { q: "My school is not part of the pilot. Can I still take part?", a: "Yes. You can start at home or with friends. Mention your school when you register, so we know where interest is growing." },
   { q: "Has the pilot at Vidyaniketan School been approved?", a: "Not yet. It is a proposal, and depends on approval by the school authorities and Mrs. Hansa Vithani’s agreement to mentor it." },
-  { q: "Are the pictures on this website real?", a: "They are illustrations, made with AI, of what a Green School could look like. They do not show existing installations or real students." },
+  { q: "Are the pictures on this website real?", a: "Apart from the portrait of AB, our Youth Ambassador, they are illustrations made with AI. They show what a Green School could look like, not existing installations or real students." },
   { q: "What happens to my details?", a: "Your answers are emailed to the Green Gang team at ab@vanaprastha.life for registration and follow-up. This website does not store them. You can ask for them to be deleted at any time; our privacy page explains how." },
 ];

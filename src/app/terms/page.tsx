@@ -27,9 +27,10 @@ export default function Terms() {
 
         <h2>Images and films</h2>
         <p>
-          The photographs on this website were created with artificial
-          intelligence. They, and the films, illustrate ideas. They do not show
-          real students, schools or installations.
+          Apart from the portrait of AB, our Youth Ambassador, the photographs on
+          this website were created with artificial intelligence. They, and the
+          films, illustrate ideas. They do not show real students, schools or
+          installations.
         </p>
 
         <h2>Guidance on growing and composting</h2>

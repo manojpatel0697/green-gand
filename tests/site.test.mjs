@@ -5,7 +5,7 @@ import test, { after, before } from "node:test";
 
 const PORT = 3199;
 const BASE = `http://localhost:${PORT}`;
-const PAGES = ["/", "/about", "/green-school", "/vision-2047", "/impact", "/join", "/start-at-home", "/privacy", "/terms"];
+const PAGES = ["/", "/about", "/green-school", "/vision-2047", "/impact", "/join", "/schools", "/start-at-home", "/privacy", "/terms"];
 const html = {};
 let server;
 

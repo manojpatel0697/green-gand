@@ -5,6 +5,7 @@ import { Cta } from "@/components/Cta";
 import { StagePhoto } from "@/components/StagePhoto";
 import { horizons, plan, treeCare } from "@/lib/content";
 import { pilotYear, trees } from "@/lib/more-content";
+import ambassador from "@/images/ambassador.jpg";
 import campus from "@/images/campus.jpg";
 import vision from "@/images/vision.jpg";
 import visionWide from "@/images/vision-wide.jpg";
@@ -67,6 +68,32 @@ export default function Vision() {
         </div>
       </section>
 
+      <section className="section section--dark">
+        <div className="wrap split">
+          <div className="photo photo--portrait">
+            <Image
+              src={ambassador}
+              alt="AB, Youth Ambassador, in a green Hasire Usiru T-shirt on a garden path"
+              fill
+              sizes="(max-width: 800px) 92vw, 480px"
+              style={{ objectPosition: "50% 0%" }}
+            />
+          </div>
+          <div>
+            <h2 className="statement">A personal commitment.</h2>
+            <p className="lead">
+              AB proposes to fund the first 50–100 trees from the income AB earns
+              as Vanaprastha Youth Ambassador.
+            </p>
+            <p>
+              It is one student’s first step towards three trees for every
+              Indian, and an invitation for others to take theirs.
+            </p>
+            <Link href="/join" className="text-link">Join The Green Gang</Link>
+          </div>
+        </div>
+      </section>
+
       <section className="section section--tint">
         <div className="wrap split split--steps">
           <div>
@@ -88,7 +115,7 @@ export default function Vision() {
             <div className="photo photo--wide">
               <Image
                 src={campus}
-                alt="Children reading and playing in the shade of fruit trees"
+                alt="Four students reading together under a mango tree"
                 fill
                 sizes="(max-width: 800px) 92vw, 640px"
               />

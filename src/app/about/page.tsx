@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import { Cta } from "@/components/Cta";
 import { StagePhoto } from "@/components/StagePhoto";
 import { beliefs, pilotSteps, principles } from "@/lib/content";
 import { objectives, people } from "@/lib/more-content";
 import about from "@/images/about.jpg";
 import aboutWide from "@/images/about-wide.jpg";
+import ambassador from "@/images/ambassador.jpg";
 import impact from "@/images/impact.jpg";
 
 export const metadata: Metadata = {
@@ -94,7 +96,38 @@ export default function About() {
         </div>
       </section>
 
-      <section className="section section--top">
+      <section className="section section--tint">
+        <div className="wrap split">
+          <div className="photo photo--portrait">
+            <Image
+              src={ambassador}
+              alt="AB, Youth Ambassador, in a green Hasire Usiru T-shirt on a garden path"
+              fill
+              sizes="(max-width: 800px) 92vw, 480px"
+              style={{ objectPosition: "50% 0%" }}
+            />
+          </div>
+          <div>
+            <h2>Meet AB, our Youth Ambassador</h2>
+            <p className="lead">One team. One purpose. One Green Revolution.</p>
+            <p>
+              The Green Gang began with a student who believed that caring for the
+              environment should be a way of life. AB is Youth Ambassador of
+              Vanaprastha Eco Village, and wants to inspire young environmental
+              leaders through practical action.
+            </p>
+            <p>
+              AB will lead student engagement and learning, with teachers and other
+              adults to guide the work. Local farmers and skilled professionals
+              join as partners, so students learn from people who do this every
+              day.
+            </p>
+            <Link href="/schools" className="text-link">Start a Green Gang at your school</Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
         <div className="wrap">
           <h2>What we believe</h2>
           <ul className="principles">

@@ -21,9 +21,9 @@ export async function Footer() {
           <p className="footer__motto">One school. One city. One nation.</p>
           <p className="footer__note">
             Proposed programme, subject to school approval and technical
-            feasibility. Photographs are illustrations made with AI. They and the
-            films show the proposed concept, not existing installations, real
-            students or school endorsement.
+            feasibility. Apart from the portrait of AB, photographs are illustrations made
+            with AI. They and the films show the proposed concept, not existing
+            installations, real students or school endorsement.
           </p>
         </div>
         <nav className="footer__nav" aria-label="Footer">
@@ -31,6 +31,7 @@ export async function Footer() {
             <Link key={i.href} href={i.href}>{i.label}</Link>
           ))}
           <Link href="/impact">Impact</Link>
+          <Link href="/schools">For schools</Link>
           <Link href="/start-at-home">Start at home</Link>
           <Link href="/join">Join us</Link>
         </nav>

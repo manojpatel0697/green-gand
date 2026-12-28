@@ -9,6 +9,7 @@ import { pillars, revolutions } from "@/lib/more-content";
 import water from "@/images/water.jpg";
 import hero from "@/images/hero.jpg";
 import heroWide from "@/images/hero-wide.jpg";
+import ambassador from "@/images/ambassador.jpg";
 import laboratory from "@/images/laboratory.jpg";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
@@ -17,7 +18,7 @@ export default function Home() {
   return (
     <>
       <section className="stage stage--home">
-        <StagePhoto wide={heroWide} phone={hero} phoneFocus="42% 50%" alt="Four students planting a mango sapling in a sunny school courtyard" />
+        <StagePhoto wide={heroWide} phone={hero} phoneFocus="42% 40%" alt="Four students in Green Gang shirts planting a mango sapling in a sunny school courtyard" />
         <div className="wrap stage__content">
           <div className="stage__copy">
             <p className="byline">An initiative by CURLY GURLY</p>
@@ -65,10 +66,39 @@ export default function Home() {
           <div className="photo photo--wide">
             <Image
               src={laboratory}
-              alt="A teacher and students measuring lettuce in a school greenhouse"
+              alt="A teacher and students tending lettuce in a school greenhouse"
               fill
               sizes="(max-width: 800px) 92vw, 760px"
             />
+          </div>
+        </div>
+      </section>
+
+      <section className="section section--tint">
+        <div className="wrap split">
+          <div className="photo photo--portrait">
+            <Image
+              src={ambassador}
+              alt="AB, Youth Ambassador, in a green Hasire Usiru T-shirt on a garden path"
+              fill
+              sizes="(max-width: 800px) 92vw, 480px"
+              style={{ objectPosition: "50% 0%" }}
+            />
+          </div>
+          <div>
+            <h2 className="statement">It started with one student.</h2>
+            <p className="lead">
+              AB, our Youth Ambassador, wants every school to have a Green Gang.
+            </p>
+            <p>
+              The movement grew out of Hasire Usiru. It brings students, teachers,
+              parents, support staff and communities together, whatever their
+              background, to do something useful for the place they share.
+            </p>
+            <div className="actions">
+              <Link href="/about" className="button">Meet AB</Link>
+              <Link href="/schools" className="text-link">Bring it to your school</Link>
+            </div>
           </div>
         </div>
       </section>

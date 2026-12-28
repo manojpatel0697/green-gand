@@ -5,7 +5,7 @@ import campus from "@/images/campus.jpg";
 /* Home */
 export const pillars = [
   {
-    title: "Grow", image: growboxes, alt: "Students looking into a solar GrowBox full of greens",
+    title: "Grow", image: growboxes, alt: "Two students beside a solar GrowBox full of greens",
     text: "Turn walls, balconies and quiet corners into places that produce food. A child who has waited weeks for a tomato rarely throws one away.",
   },
   {
@@ -13,7 +13,7 @@ export const pillars = [
     text: "See leftovers, rainwater and sunlight as resources. What a school throws out today could feed its garden and light its corridors tomorrow.",
   },
   {
-    title: "Nurture", image: campus, alt: "Children reading and playing in the shade of fruit trees",
+    title: "Nurture", image: campus, alt: "Four students reading together under a mango tree",
     text: "Plant trees, then stay with them. Care is a habit, and it spreads from saplings to classrooms, families and streets.",
   },
 ];
@@ -161,4 +161,35 @@ export const moreFaqs = [
   { q: "Can a whole class or school register together?", a: "Yes. Ask a teacher or parent to fill in the form as the adult contact, and explain your group in the last question." },
   { q: "I live outside Bengaluru. Is there a place for me?", a: "Yes. The first pilot is proposed in Bengaluru, and the aim is to reach the whole country by 2035. You can begin at home today." },
   { q: "I am a farmer or an expert. How can I help?", a: "We would love to learn from you. Register, and tell us what you know and how you would like to share it." },
+];
+
+/* Schools: from the Green Gang master school proposal */
+export const pilotDays = [
+  { title: "Before day one", text: "The school gives its consent and names a teacher and an adult coordinator. Covered bins, scales, signs and protective gear are ready." },
+  { title: "Lunch, every day", text: "Students take only what they need and put unavoidable scraps in labelled bins. Adults weigh them, note any mixing and arrange same-day collection." },
+  { title: "Measure and compare", text: "The first few days set the baseline. The days that follow show whether awareness makes a difference, in grams per student per day." },
+  { title: "Review together", text: "School leaders see the real results and decide what comes next." },
+];
+
+export const schoolRoles = [
+  { title: "School leaders and teachers", text: "Approve the site and activities, name responsible adults, link the work to existing science and activity periods, and review safety and results." },
+  { title: "Students and AB", text: "Lead awareness, creative campaigns, planting and observation. Keep group records, with a teacher’s supervision." },
+  { title: "Support staff and parents", text: "Adults oversee sorting, handling and weighing. Parents carry waste reduction and tree care home." },
+  { title: "Local farmers", text: "Teach growing, harvesting and crop care, as partners in learning." },
+];
+
+export const toolkit = [
+  "A simple plan written for your school",
+  "A safety checklist",
+  "Waste and water logs",
+  "A crop diary",
+  "Teaching activities",
+  "A tree-survival register",
+  "A clear reporting template",
+];
+
+export const invitation = [
+  { title: "What we ask", items: ["A conversation about the pilot", "Safe collection points and one responsible adult lead", "Approval of the measuring and treatment plan", "A review of the results before any next phase"] },
+  { title: "What we bring", items: ["A founding vision", "A practical learning framework", "Pilot planning and a student team", "The intention to bring in farmers, sponsors and qualified partners as needed"] },
+  { title: "What we measure", items: ["Food waste per student per day", "How well waste is sorted", "Participation and learning", "Harvests, and trees that survive"] },
 ];
